@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "C:\\Users\\maxsud.hamidli\\projects\\Cloudsales"
+    ],
+    "allow": [
+      "Bash(php -l index.php)",
+      "Bash(php -l services.php)",
+      "Bash(php -l cloud.php)",
+      "Bash(php -l about.php)",
+      "Bash(php -l contact.php)"
+    ]
+  }
+}
